@@ -72,7 +72,8 @@ The standalone page embeds the same calculation as `model.js`. After editing the
 ## Related experiments in this repository
 
 - [Cognitive friction in the classroom](https://kimphuctran.github.io/ai-delegation-lab/experiments/cognitive-friction-lab/) · What can students still solve after the assistant is switched off? [Source and assumptions](https://github.com/kimphuctran/ai-delegation-lab/tree/master/experiments/cognitive-friction-lab)  
-  Related manuscript · [*Cognitive Friction as a Pedagogical Philosophy for Critical Thinking in the Age of Generative AI: A Human-Centered Framework for Engineering, Economics and Management Education*](https://github.com/kimphuctran/ai-delegation-lab/tree/master/experiments/cognitive-friction-lab#related-manuscript)
+  Related manuscript · [*Cognitive Friction as a Pedagogical Philosophy for Critical Thinking in the Age of Generative AI: A Human-Centered Framework for Engineering, Economics and Management Education*](https://github.com/kimphuctran/ai-delegation-lab/tree/master/experiments/cognitive-friction-lab#related-manuscript)  
+  Kim Phuc Tran and Thi Anh Dao Nguyen
 - [Creative output under AI feedback](https://kimphuctran.github.io/ai-delegation-lab/experiments/creative-feedback-lab/) · Do higher scores mean the team produced more qualifying ideas? [Source and assumptions](https://github.com/kimphuctran/ai-delegation-lab/tree/master/experiments/creative-feedback-lab)  
   Related manuscript · [*Evaluating creative output under AI feedback: Participation and rating uncertainty*](https://github.com/kimphuctran/ai-delegation-lab/tree/master/experiments/creative-feedback-lab#related-manuscript)
 

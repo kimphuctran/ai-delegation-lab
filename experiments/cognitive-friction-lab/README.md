@@ -1,6 +1,6 @@
 # Cognitive friction in the classroom
 
-[Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran) · ENSAIT, Université de Lille · GEMTEX
+[Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran) · Thi Anh Dao Nguyen
 
 ## What can students still solve after the assistant is switched off?
 
