@@ -8,7 +8,16 @@ Engineering students use AI to schedule jobs on a production line. Some check a 
 
 [Run this lab](https://kimphuctran.github.io/ai-delegation-lab/experiments/cognitive-friction-lab/) · [Download the standalone lab](https://github.com/kimphuctran/ai-delegation-lab/raw/refs/heads/master/experiments/cognitive-friction-lab/index.html) · [Inspect the calculation](model.js) · [Check the examples](model.test.js)
 
+## Related manuscript
+
+*Cognitive Friction as a Pedagogical Philosophy for Critical Thinking in the Age of Generative AI: A Human-Centered Framework for Engineering, Economics and Management Education*  
+Kim Phuc Tran and Thi Anh Dao Nguyen · **Under review**
+
 [![Practice performance, retention and transfer in the interactive lab](preview.webp)](https://kimphuctran.github.io/ai-delegation-lab/experiments/cognitive-friction-lab/)
+
+### Research origins
+
+In **2021**, Kim Phuc Tran chaired a committee developing an AI and Data Science engineering programme at Dong A University. This study asks how much effort students should spend checking an AI suggestion if they will later need to solve a problem independently.
 
 ## A first experiment
 

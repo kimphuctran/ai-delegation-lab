@@ -8,7 +8,16 @@ A design studio assigns one brief to each of 100 people. Some submit no idea, an
 
 [Run this lab](https://kimphuctran.github.io/ai-delegation-lab/experiments/creative-feedback-lab/) · [Download the standalone lab](https://github.com/kimphuctran/ai-delegation-lab/raw/refs/heads/master/experiments/creative-feedback-lab/index.html) · [Inspect the calculation](model.js) · [Check the examples](model.test.js)
 
+## Related manuscript
+
+*Evaluating creative output under AI feedback: Participation and rating uncertainty*  
+Kim Phuc Tran · **Under review**
+
 [![Output as the quality of unrated ideas varies in the interactive lab](preview.webp)](https://kimphuctran.github.io/ai-delegation-lab/experiments/creative-feedback-lab/)
+
+### Research origins
+
+The programme on AI and data science for the fashion industry began in **2019**. The present study looks at how to evaluate a design team’s creative output when some people submit no work and judges rate only some of the ideas.
 
 ## A first experiment
 
