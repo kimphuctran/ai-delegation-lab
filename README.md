@@ -6,9 +6,9 @@
 
 A team chooses how to prepare client proposals. Compare three AI services that differ in speed and thoroughness as the team changes what it values and learns to do more on its own.
 
-[Download the standalone lab](https://github.com/kimphuctran/ai-delegation-lab/raw/refs/heads/master/index.html) · [Inspect the calculation](model.js) · [Check the examples](model.test.js)
+[Run this lab](https://kimphuctran.github.io/ai-delegation-lab/) · [Download the standalone lab](https://github.com/kimphuctran/ai-delegation-lab/raw/refs/heads/master/index.html) · [Inspect the calculation](model.js) · [Check the examples](model.test.js)
 
-[![Value of each service after paying the fee in the interactive lab](preview.webp)](index.html)
+[![Value of each service after paying the fee in the interactive lab](preview.webp)](https://kimphuctran.github.io/ai-delegation-lab/)
 
 ## A first experiment
 
@@ -59,3 +59,10 @@ node scenarios.test.js
 The standalone page embeds the same calculation as `model.js`. After editing the model, use `node sync.js` to refresh the embedded copy. The README table and screenshot reflect the original settings.
 
 [Explore the research software collection](https://sites.google.com/view/kim-phuc-tran#h.sgnovtza0enc)
+
+## Related experiments in this repository
+
+- [Cognitive friction in the classroom](https://kimphuctran.github.io/ai-delegation-lab/experiments/cognitive-friction-lab/) · What can students still solve after the assistant is switched off? [Source and assumptions](experiments/cognitive-friction-lab/)
+- [Creative output under AI feedback](https://kimphuctran.github.io/ai-delegation-lab/experiments/creative-feedback-lab/) · Do higher scores mean the team produced more qualifying ideas? [Source and assumptions](experiments/creative-feedback-lab/)
+
+[Browse all 17 interactive research labs](https://kimphuctran.github.io/public-investment-lab/experiments/)
