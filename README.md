@@ -1,5 +1,7 @@
 # The value of AI delegation
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 [Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran) · ENSAIT, Université de Lille · GEMTEX
 
 ## Can the same AI service become worth more without improving?

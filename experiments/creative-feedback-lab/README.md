@@ -1,5 +1,7 @@
 # Creative output under AI feedback
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 [Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran) · ENSAIT, Université de Lille · GEMTEX
 
 ## Do higher scores mean the team produced more qualifying ideas?

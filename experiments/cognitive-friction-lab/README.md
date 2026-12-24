@@ -1,5 +1,7 @@
 # Cognitive friction in the classroom
 
+**English** · [Français](README.fr.md) · [Nederlands](README.nl.md) · [Tiếng Việt](README.vi.md)
+
 [Kim Phuc Tran](https://sites.google.com/view/kim-phuc-tran) · Thi Anh Dao Nguyen
 
 ## What can students still solve after the assistant is switched off?
